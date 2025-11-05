@@ -1,0 +1,5 @@
+flask[async]==3.0.3
+flask-basicauth==0.2.0
+nest-asyncio==1.6.0
+litellm==1.75.0
+python-dotenv==1.1.0
